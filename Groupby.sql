@@ -1,0 +1,1 @@
+SELECT branch , COUNT(*) FROM student GROUP BY branch;

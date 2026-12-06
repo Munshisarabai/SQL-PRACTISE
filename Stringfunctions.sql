@@ -1,0 +1,13 @@
+SELECT UPPER(name) FROM student;
+SELECT LOWER(name) FROM student;
+SELECT LOWER(marks) FROM student;
+SELECT LPAD(name,8,'-') FROM student;
+SELECT RPAD(name,8,'-') FROM student;
+SELECT LTRIM(name) FROM student;
+SELECT RTRIM(name) FROM student;
+SELECT CONCAT(name,id) FROM student;
+SELECT LENGTH(name) FROM student;
+SELECT REPLACE(`EMAIL`,'a','s') FROM student;
+SELECT REVERSE(name) FROM student;
+SELECT SUBSTRING(name,1,4) FROM student;
+SELECT INSTR(name,'a')FROM student;
