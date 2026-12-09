@@ -1,0 +1,6 @@
+CREATE DATABASE SCHOOL;
+USE SCHOOL;
+CREATE TABLE students(id INT PRIMARY KEY , name VARCHAR(25) NOT NULL,email VARCHAR(25) UNIQUE);
+INSERT INTO students VALUES(101,'SARA','sara@gmail.com');
+INSERT INTO students VALUES(102,'','some@gmail.com');
+SELECT * FROM students;

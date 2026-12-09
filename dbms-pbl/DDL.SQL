@@ -1,0 +1,10 @@
+
+CREATE DATABASE college;
+USE COLLEGE;
+CREATE table employee(id int PRIMARY KEY,name VARCHAR(50),salary DOUBLE);
+ALTER TABLE employee
+DROP COLUMN MARKS ;
+
+SELECT * FROM employee;
+ALTER TABLE employee
+ADD COLUMN email VARCHAR(50);
