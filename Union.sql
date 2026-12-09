@@ -1,0 +1,1 @@
+SELECT id FROM student UNION SELECT id FROM dept_id;
